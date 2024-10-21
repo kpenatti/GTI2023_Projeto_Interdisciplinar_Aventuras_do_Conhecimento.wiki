@@ -1,0 +1,1 @@
+- Inserir análise da competência 4 agente de mudanças
