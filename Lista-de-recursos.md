@@ -1,0 +1,1 @@
+- Listar recursos e elencar por grau de importância
