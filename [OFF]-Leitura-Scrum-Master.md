@@ -1,4 +1,5 @@
 Enunciado:
+
 Mesa Redonda: ebook As 6 competências do Scrum Master de Sucesso
 
 Objetivo: Explorar as seis principais competências de um Scrum Master bem sucedido, discutindo a importância e os desafios em torno dessas competências. Enriquecer o conteúdo do e-book com exemplos de experiências práticas e diferentes pontos de vista.
