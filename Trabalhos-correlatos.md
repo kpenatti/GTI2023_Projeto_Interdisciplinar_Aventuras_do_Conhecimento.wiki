@@ -1,1 +1,0 @@
--inserir query de busca e análise
