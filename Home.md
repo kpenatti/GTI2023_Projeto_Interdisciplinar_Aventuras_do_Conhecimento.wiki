@@ -4,4 +4,5 @@ Lista de atividades:
 2) Entrevista público alvo Para aprofundar o entendimento das necessidades aplicar um questionário do google forms ou entrevista ao público alvo;
 3) Defina seu público/personas;
 4) Alinhe-se com seus objetivos de impacto;
-5) 
+5) Frame Your Design Challenge;
+6) Plano do projeto cronograma ou timeline sprints.
