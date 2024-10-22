@@ -7,6 +7,6 @@ Lista de atividades:
 5) Frame Your Design Challenge;
 6) Plano do projeto cronograma ou timeline sprints.
 
-[OFF] Atividades complesmentares ao projeto:
+[OFF] Atividades suplementares:
 
 1) Mesa Redonda: ebook As 6 competências do Scrum Master de Sucesso.
