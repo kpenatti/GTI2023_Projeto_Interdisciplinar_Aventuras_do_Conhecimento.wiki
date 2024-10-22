@@ -19,5 +19,5 @@ Objetivo: Explorar as seis principais competências de um Scrum Master bem suced
 Considerações Finais: Individualmente, após as apresentações, fazer uma breve consideração final sobre o tema, com dicas ou reflexões para Scrum Masters em ascensão.
 ___________________________________________________________________________________________________________________________________________________________
 
-
+- [ebook](https://github.com/gti-ifpr/projeto-interdisciplinar-I/blob/main/ebooks/Ebook%20-%206%20competencias%20do%20SM%20de%20sucesso%20%5BClubedaAgilidade%5D.pdf)
 - Inserir análise da competência 4 agente de mudança.
