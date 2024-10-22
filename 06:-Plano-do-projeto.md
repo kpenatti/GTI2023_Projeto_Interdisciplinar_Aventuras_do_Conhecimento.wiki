@@ -1,4 +1,5 @@
 Enunciado:
+
 Plano do projeto cronograma ou timeline sprints (contexto sequenciador - definição de mvp + incrementos) - matriz de riscos
 ___________________________________________________________________________________________________________________________________________________________
 
