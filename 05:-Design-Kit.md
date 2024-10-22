@@ -1,4 +1,5 @@
 Enunciado:
+
 Frame Your Design Challenge (https://www.designkit.org/methods/frame-your-design-challenge.html) Para auxiliar na visualização das informações coletadas a fim de compreender as necessidades, desafios e problemas, responder as questões predefinidas na ferramenta Design Kit de definição do problema:
 
 Qual é o problema que você está tentando resolver?
