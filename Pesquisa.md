@@ -1,1 +1,0 @@
-- Inserir resultado da pesquisa, inferências e gráficos
