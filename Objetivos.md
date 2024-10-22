@@ -1,1 +1,1 @@
-- Inserir 3 objetivos de negócio (de impacto) + ODS
+- Inserir 3 objetivos de negócio (de impacto) + ODS (https://www.designkit.org/methods/align-on-your-impact-goals.html)
