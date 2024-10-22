@@ -1,0 +1,5 @@
+Enunciado:
+Defina seu público/personas - https://www.geradordepersonas.com.br/
+___________________________________________________________________________________________________________________________________________________________
+
+- Inserir persona do cliente

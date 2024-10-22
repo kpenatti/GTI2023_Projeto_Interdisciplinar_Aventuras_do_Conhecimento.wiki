@@ -1,1 +1,0 @@
-- Inserir persona do cliente (https://www.geradordepersonas.com.br/)
