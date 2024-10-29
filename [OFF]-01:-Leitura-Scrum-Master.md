@@ -21,3 +21,11 @@ ________________________________________________________________________________
 
 - [ebook](https://github.com/gti-ifpr/projeto-interdisciplinar-I/blob/main/ebooks/Ebook%20-%206%20competencias%20do%20SM%20de%20sucesso%20%5BClubedaAgilidade%5D.pdf)
 - Inserir análise da competência 4 agente de mudança.
+
+
+- identificar e eliminar obstáculos
+- remover impedimentos burocráticos
+- resolver conflitos
+- desafiar práticas e comportamentos
+- promover cultura de melhoria contínua e inovação
+- capacitar
