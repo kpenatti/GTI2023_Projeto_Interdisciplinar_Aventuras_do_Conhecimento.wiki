@@ -12,10 +12,10 @@ Neste ponto o entendimento da necessidade do produto guiará as atividades segui
 
 O template é:
 
-Para [Cliente Final]
-Cujo [problema que precisa ser resolvido],
-O [nome do produto]
-É um [categoria do produto]
-Que [benefício chave, razão para adquiri-lo]
-Diferentemente de [alternativa da concorrência],
-O nosso produto [diferença chave].
+- Para [Cliente Final]
+- Cujo [problema que precisa ser resolvido],
+- O [nome do produto]
+- É um [categoria do produto]
+- Que [benefício chave, razão para adquiri-lo]
+- Diferentemente de [alternativa da concorrência],
+- O nosso produto [diferença chave].
