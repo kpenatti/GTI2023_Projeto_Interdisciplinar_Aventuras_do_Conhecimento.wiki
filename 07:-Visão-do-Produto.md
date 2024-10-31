@@ -1,7 +1,7 @@
-Histórico da Revisão
-data: 31/10/2024
-versão: 0.1
-descrição: criação do documento
+Histórico da Revisão/
+data: 31/10/2024/
+versão: 0.1/
+descrição: criação do documento/
 autor: Kaique de M. Penatti
 
 fonte: Lean Inception: Como Alinhar Pessoas e Construir o Produto Certo
@@ -22,11 +22,11 @@ O template é:
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Histórico da Revisão
-data: 31/10/2024
-versão: 0.2
-descrição: criação do documento
-autor: Kaique de M. Penatti
+Histórico da Revisão/
+data: 31/10/2024/
+versão: 0.2/
+descrição: criação do documento/
+autor: Kaique de M. Penatti/
 
 - Para micro empresas e autônomos que atuam com desenvolvimento de software
 - Cujo produto careça de um projeto estruturado e formal,
