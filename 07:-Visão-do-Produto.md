@@ -1,8 +1,8 @@
-Histórico da Revisão
-data: 31/10/2024
-versão: 0.1
-descrição: criação do documento
-autor: Kaique de M. Penatti
+> Histórico da Revisão
+> data: 31/10/2024
+> versão: 0.1
+> descrição: criação do documento
+> autor: Kaique de M. Penatti
 
 fonte: Lean Inception: Como Alinhar Pessoas e Construir o Produto Certo
 
@@ -21,16 +21,16 @@ O template é:
 - O nosso produto [diferença chave].
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Histórico da Revisão
-data: 31/10/2024
-versão: 0.2
-descrição: criação do documento
-autor: Kaique de M. Penatti
+> Histórico da Revisão
+> data: 31/10/2024
+> versão: 0.2
+> descrição: criação do documento
+> autor: Kaique de M. Penatti
 
 - Para micro empresas e autônomos que atuam com desenvolvimento de software
 - Cujo produto careça de um projeto estruturado e formal,
 - A "AgileDeploy"
 - É uma consultoria
 - Que viabiliza a entrega de softwares atendendo às práticas de DevOps que garantem a redução de falhas e agiliza a produção
-- Diferentemente de cursos e treinamentos,
+- Diferentemente de cursos e treinamentos (como encontrados em plataformas como Youtube, Alura, UDEMY, ADA Tech, Datacamp, Universidades...) 
 - O nosso serviço atende de forma acessível desenvolvedores que procuram empenhar todo o foco na produção criativa sem abrir mão de uma estrutura a nível de grandes empresas.
