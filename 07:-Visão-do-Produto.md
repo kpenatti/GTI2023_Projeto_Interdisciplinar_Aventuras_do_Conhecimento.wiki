@@ -19,3 +19,18 @@ O template é:
 - Que [benefício chave, razão para adquiri-lo]
 - Diferentemente de [alternativa da concorrência],
 - O nosso produto [diferença chave].
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Histórico da Revisão
+data: 31/10/2024
+versão: 0.2
+descrição: criação do documento
+autor: Kaique de M. Penatti
+
+- Para micro empresas e autônomos que atuam com desenvolvimento de software
+- Cujo produto careça de um projeto estruturado e formal,
+- A "AgileDeploy"
+- É uma consultoria
+- Que viabiliza a entrega de softwares atendendo às práticas de DevOps que garantem a redução de falhas e agiliza a produção
+- Diferentemente de cursos e treinamentos,
+- O nosso serviço atende de forma acessível desenvolvedores que procuram empenhar todo o foco na produção criativa sem abrir mão de uma estrutura a nível de grandes empresas.
