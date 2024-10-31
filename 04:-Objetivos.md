@@ -10,4 +10,4 @@ ODS: 8 Trabalho decente e crescimento econômico
 
 [Quadro de objetivos - Trello](https://miro.com/welcomeonboard/OFVBeER1SzJTTTlSYzNTRU8wVjBxU1N5YTZaNXdhWHdzRGZ2TEx3YkswbzJyRU05SVpJN2hiUE5uajd2T1lweXwzNDU4NzY0NjA1MzQ0MzcyOTYyfDI=?share_link_id=850784087026)
 
->>> Inserir 3 objetivos de negócio (de impacto)
+> Inserir 3 objetivos de negócio (de impacto)
