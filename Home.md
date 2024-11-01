@@ -6,6 +6,7 @@ Lista de atividades:
 4) Alinhe-se com seus objetivos de impacto;
 5) Frame Your Design Challenge;
 6) Plano do projeto cronograma ou timeline sprints.
+7) 
 
 [OFF] Atividades suplementares:
 
