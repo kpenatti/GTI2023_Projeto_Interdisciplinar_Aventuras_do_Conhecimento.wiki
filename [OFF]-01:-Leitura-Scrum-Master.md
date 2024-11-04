@@ -1,3 +1,21 @@
+> Histórico da Revisão/ data: 28/10/2024/ versão: 0.2/ descrição: criação do documento/ autor: Kaique de M. Penatti
+
+- [ebook](https://github.com/gti-ifpr/projeto-interdisciplinar-I/blob/main/ebooks/Ebook%20-%206%20competencias%20do%20SM%20de%20sucesso%20%5BClubedaAgilidade%5D.pdf)
+
+
+Termos-chave "competência 4 agente de mudança":
+
+- identificar e eliminar obstáculos
+- remover impedimentos burocráticos
+- resolver conflitos
+- desafiar práticas e comportamentos
+- promover cultura de melhoria contínua e inovação
+- capacitar
+
+___________________________________________________________________________________________________________________________________________________________
+
+> Histórico da Revisão/ data: 28/10/2024/ versão: 0.1/ descrição: criação do documento/ autor: Kaique de M. Penatti
+
 Enunciado:
 
 Mesa Redonda: ebook As 6 competências do Scrum Master de Sucesso
@@ -17,16 +35,3 @@ Objetivo: Explorar as seis principais competências de um Scrum Master bem suced
 - Competência 6: Facilitador de Conflitos. (Rodrigo e Ademilson) Pergunta: Quais técnicas podem ser utilizadas para mediar conflitos e manter o ambiente de trabalho colaborativo? Debate: Experiências com conflitos em equipes ágeis e como transformá-los em oportunidades de melhoria.
 
 Considerações Finais: Individualmente, após as apresentações, fazer uma breve consideração final sobre o tema, com dicas ou reflexões para Scrum Masters em ascensão.
-___________________________________________________________________________________________________________________________________________________________
-
-- [ebook](https://github.com/gti-ifpr/projeto-interdisciplinar-I/blob/main/ebooks/Ebook%20-%206%20competencias%20do%20SM%20de%20sucesso%20%5BClubedaAgilidade%5D.pdf)
-
-
-Termos-chave "competência 4 agente de mudança":
-
-- identificar e eliminar obstáculos
-- remover impedimentos burocráticos
-- resolver conflitos
-- desafiar práticas e comportamentos
-- promover cultura de melhoria contínua e inovação
-- capacitar
