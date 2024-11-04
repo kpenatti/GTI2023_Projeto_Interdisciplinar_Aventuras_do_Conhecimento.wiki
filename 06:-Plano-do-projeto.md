@@ -5,6 +5,13 @@ ________________________________________________________________________________
 
 Prévia:
 ![image](https://github.com/user-attachments/assets/21d78f55-f011-4791-8a27-19a0610726dd)
+![image](https://github.com/user-attachments/assets/b9acc4d3-0ef2-4580-be3f-98e6595b0fad)
+![image](https://github.com/user-attachments/assets/8dd1c745-3daf-44aa-93c4-9e13678629f2)
+![image](https://github.com/user-attachments/assets/2a5c52bd-bec3-4391-87f5-783b21ae2c22)
+![image](https://github.com/user-attachments/assets/b25f1407-8fcd-4503-8823-0bea08a7aff8)
+![image](https://github.com/user-attachments/assets/bf4d51bd-eb27-4d61-9e67-b5a412de9f49)
+![image](https://github.com/user-attachments/assets/95dec451-ad4e-4788-b55c-21cf6e83ed85)
+
 
 ___________________________________________________________________________________________________________________________________________________________
 
