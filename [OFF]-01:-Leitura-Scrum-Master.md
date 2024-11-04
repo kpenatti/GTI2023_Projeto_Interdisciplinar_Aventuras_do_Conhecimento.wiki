@@ -1,3 +1,4 @@
+___________________________________________________________________________________________________________________________________________________________
 > Histórico da Revisão/ data: 28/10/2024/ versão: 0.2/ descrição: criação do documento/ autor: Kaique de M. Penatti
 
 - [ebook](https://github.com/gti-ifpr/projeto-interdisciplinar-I/blob/main/ebooks/Ebook%20-%206%20competencias%20do%20SM%20de%20sucesso%20%5BClubedaAgilidade%5D.pdf)
