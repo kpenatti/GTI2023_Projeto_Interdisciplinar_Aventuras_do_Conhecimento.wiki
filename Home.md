@@ -15,3 +15,7 @@ Lista de atividades:
 [OFF] Atividades suplementares:
 
 1) Mesa Redonda: ebook As 6 competências do Scrum Master de Sucesso.
+
+Observações:
+- * Concluir
+- ** Iniciar
