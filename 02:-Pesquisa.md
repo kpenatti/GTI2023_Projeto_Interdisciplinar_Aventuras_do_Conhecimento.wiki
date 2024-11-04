@@ -2,7 +2,7 @@ Enunciado:
 
 Entrevista público alvo Para aprofundar o entendimento das necessidades aplicar um questionário do google forms ou entrevista ao público alvo
 ___________________________________________________________________________________________________________________________________________________________
-- [Google Forms - Pesquisa](https://docs.google.com/forms/d/e/1FAIpQLSceSlTTzgJ3arm8oa7OWz0fGDS5OGuvIAiG4hE0zcDhyC4QDA/viewform?usp=sf_link)
+- [Google Forms - Pesquisa](https://forms.gle/KhVEMsMoxgKZ7oxX8)
 
 - Inserir resultado da pesquisa, inferências e gráficos
 
