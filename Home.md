@@ -1,3 +1,6 @@
+___________________________________________________________________________________________________________________________________________________________
+
+>Histórico da Revisão/ data: 21/10/2024/ versão: 0.1/ descrição: criação do documento/ autor: Kaique de M. Penatti
 Lista de atividades:
 
 1) Pesquisa secundária Análise de trabalhos correlatos ou similares para coleta de informações;
