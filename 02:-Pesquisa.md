@@ -1,8 +1,17 @@
+>Histórico da Revisão/ data: 28/10/2024/ versão: 0.2/ descrição: criação do documento/ autor: Kaique de M. Penatti
+
+- [Google Forms - Pesquisa](https://forms.gle/KhVEMsMoxgKZ7oxX8)
+
+Prévia:
+
+
+___________________________________________________________________________________________________________________________________________________________
+
+>Histórico da Revisão/ data: 21/10/2024/ versão: 0.1/ descrição: criação do documento/ autor: Kaique de M. Penatti
+
 Enunciado:
 
 Entrevista público alvo Para aprofundar o entendimento das necessidades aplicar um questionário do google forms ou entrevista ao público alvo
-___________________________________________________________________________________________________________________________________________________________
-- [Google Forms - Pesquisa](https://forms.gle/KhVEMsMoxgKZ7oxX8)
 
 - Inserir resultado da pesquisa, inferências e gráficos
 
