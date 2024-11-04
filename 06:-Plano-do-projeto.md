@@ -1,3 +1,4 @@
+___________________________________________________________________________________________________________________________________________________________
 >Histórico da Revisão/ data: 04/11/2024/ versão: 0.2/ descrição: criação do documento/ autor: Kaique de M. Penatti
 
 [Projeto - Trello](https://trello.com/invite/b/6716e176a497a612848eeb09/ATTI149389bb2db97c69ac142e24da3aac072BD93735/assessoria-producao-de-software)
