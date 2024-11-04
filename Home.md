@@ -1,7 +1,7 @@
 ___________________________________________________________________________________________________________________________________________________________
 
 >Histórico da Revisão/ data: 21/10/2024/ versão: 0.1/ descrição: criação do documento/ autor: Kaique de M. Penatti
-Lista de atividades:
+Atividades:
 
 1) Pesquisa secundária Análise de trabalhos correlatos ou similares para coleta de informações;
 2) Entrevista público alvo Para aprofundar o entendimento das necessidades aplicar um questionário do google forms ou entrevista ao público alvo;
