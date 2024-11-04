@@ -2,7 +2,7 @@
 data: 31/10/2024/
 versão: 0.2/
 descrição: criação do documento/
-autor: Kaique de M. Penatti/
+autor: Kaique de M. Penatti
 
 - Para micro empresas e autônomos que atuam com desenvolvimento de software
 - Cujo produto careça de um projeto estruturado e formal,
