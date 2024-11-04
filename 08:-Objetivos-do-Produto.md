@@ -1,4 +1,4 @@
-Histórico da Revisão/ data: 31/10/2024/ versão: 0.1/ descrição: criação do documento/ autor: Kaique de M. Penatti
+>Histórico da Revisão/ data: 31/10/2024/ versão: 0.1/ descrição: criação do documento/ autor: Kaique de M. Penatti
 
 [Quadro de Objetivos do Produto - Miro](https://miro.com/app/board/uXjVLLfejg0=/?share_link_id=829827090041)
 
