@@ -1,10 +1,14 @@
 ___________________________________________________________________________________________________________________________________________________________
->Histórico da Revisão/ data: 28/10/2024/ versão: 0.2/ descrição: criação do documento/ autor: Kaique de M. Penatti
+>Histórico da Revisão/ data: 12/11/2024/ versão: 0.3/ descrição: edição/ autor: Kaique de M. Penatti
 
 - [Google Forms - Pesquisa](https://forms.gle/KhVEMsMoxgKZ7oxX8)
 
 Prévia:
 
+![image](https://github.com/user-attachments/assets/901eaf8d-226b-4fb4-b93a-fb7b855a09b4)
+![image](https://github.com/user-attachments/assets/cff0adc9-f12f-43c6-b329-abc8c18249c3)
+![image](https://github.com/user-attachments/assets/8d32c1ee-6e7c-4ef2-82dd-85ba43915719)
+![image](https://github.com/user-attachments/assets/06e293ad-49bd-457a-a82f-332d767fdb8e)
 
 ___________________________________________________________________________________________________________________________________________________________
 
