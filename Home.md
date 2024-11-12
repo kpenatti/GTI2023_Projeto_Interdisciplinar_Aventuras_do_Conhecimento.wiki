@@ -9,3 +9,4 @@ ATIVIDADES
 Observações:
 - "*" Concluir
 - "**" Iniciar
+- "***" Em andamento
