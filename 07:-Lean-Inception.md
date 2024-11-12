@@ -23,6 +23,7 @@ OBJETIVOS DO PRODUTO
 [Quadro de Objetivos do Produto - Miro](https://miro.com/app/board/uXjVLLfejg0=/?share_link_id=829827090041)
 
 Prévia:
+
 ![image](https://github.com/user-attachments/assets/11c6e878-3621-44c0-a046-643becc0eed1)
 
 
@@ -31,6 +32,7 @@ PERSONA
 [PDF Persona - Pietro](https://drive.google.com/file/d/1igUlxEpZ-np9giOA0Vh-HgKBNx3GRW_E/view?usp=sharing)
 
 Prévia:
+
 ![image](https://github.com/user-attachments/assets/c76c0f1d-2c25-42a8-a04b-3165a1207754)
 ![image](https://github.com/user-attachments/assets/c5e84f3c-3fd3-43e3-8095-834523d04c79)
 
@@ -41,6 +43,7 @@ JORNADAS DO USUÁRIO
 [Jornada do Usuário - Miro](https://miro.com/welcomeonboard/ZVNSZlpRNzl3eVppYzc4ZFFXUTVlUXdLWDk5djFWUk16dnJsY0lrNDUzdUpEU1RyYXNDSFhMRExOb2RuZnZTV3wzNDU4NzY0NjA1MzQ0MzcyOTYyfDI=?share_link_id=439247349476)
 
 Prévia:
+
 ![image](https://github.com/user-attachments/assets/d3ff726f-a7a9-4046-a535-a8449d438f20)
 ___________________________________________________________________________________________________________________________________________________________
 >Histórico da Revisão/
