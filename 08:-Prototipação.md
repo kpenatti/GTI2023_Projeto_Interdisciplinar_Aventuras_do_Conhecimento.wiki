@@ -1,5 +1,5 @@
 ___________________________________________________________________________________________________________________________________________________________
->Histórico da Revisão/ data: 02/12/2024/ versão: 0.2/ descrição: criação do documento/ autor: Kaique de M. Penatti
+>Histórico da Revisão/ data: 02/12/2024/ versão: 0.1/ descrição: criação do documento/ autor: Kaique de M. Penatti
 
 Softwares: Figma -> vetores / Quant-UX -> ícones padrões + teste de usuário superior ao Figma (os dois softwares são intercambiáveis por exportação)
 
