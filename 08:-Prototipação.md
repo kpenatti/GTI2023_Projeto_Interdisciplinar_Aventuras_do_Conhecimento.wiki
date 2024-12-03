@@ -8,4 +8,5 @@ Inspirações: Dribble / Behance / Adobe Color
 - Considerar experiência do usuário e usabilidade (vide jornada do usuário - Wiki Item 07)
 
 [Quant-UX Jornada A](https://app.quant-ux.com/#/test.html?h=a2aa10apjSzSyjyYR0KwyLNPsp3XOoSkNNtbdnZXl64QHWc6m9hIBcsiGAxy&ln=en)
+
 [Quant-UX Jornada B](https://app.quant-ux.com/#/share.html?h=a2aa10aTQtPyUOAaGY15ActjAgakysIjGoGS3lulLXKD95MOkTqX6ZjraWku)
