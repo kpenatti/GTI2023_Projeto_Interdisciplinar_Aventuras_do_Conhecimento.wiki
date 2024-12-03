@@ -2,7 +2,7 @@ ________________________________________________________________________________
 >Histórico da Revisão/ data: 02/12/2024/ versão: 0.1/ descrição: criação do documento/ autor: Kaique de M. Penatti
 
 Softwares: Figma -> vetores / Quant-UX -> ícones padrões + teste de usuário superior ao Figma (os dois softwares são intercambiáveis por exportação)
-Inspirações: Dribble / Behance
+Inspirações: Dribble / Behance / Adobe Color
 
 - Teste A/B (duas opções) rápidas, práticas pois é suscetível à mudança em caso de desaprovação do cliente.
 - Considerar experiência do usuário e usabilidade (vide jornada do usuário - Wiki Item 07)
