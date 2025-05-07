@@ -1,4 +1,17 @@
 ___________________________________________________________________________________________________________________________________________________________
+>Histórico da Revisão/ data: 07/05/2025/ versão: 1.0/ descrição: edição do documento/ autor: Kaique de M. Penatti
+
+ODS 8: Trabalho decente e crescimento econômico
+
+
+Objetivos de negócio (de impacto):
+
+- Elevar a qualidade dos processos de desenvolvimento de software;
+- Estimular o desenvolvimento com uso das Engenharias de Software;
+- Adequar a produção nacional de software a padrões de exportação;
+- Tornar o software de produção nacional mais competitivo.
+
+___________________________________________________________________________________________________________________________________________________________
 >Histórico da Revisão/ data: 31/10/2024/ versão: 0.2/ descrição: criação do documento/ autor: Kaique de M. Penatti
 
 ODS 8: Trabalho decente e crescimento econômico
