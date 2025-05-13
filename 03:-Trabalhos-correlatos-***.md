@@ -4,7 +4,7 @@ ________________________________________________________________________________
 
 Análise dos trabalhos correlatos:
 
-Inspirado nos artigos [Implementação do MPS.BR na empresa Digifred Sistemas para Gestão Pública: Um Estudo de Caso ](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.ufsm.br/app/uploads/sites/333/2018/11/Implementa%C3%A7%C3%A3o_do_MPS.BR_na_empresa_Digifred_Sistemas_para_Gest%C3%A3o_P%C3%BAblica_Um_Estudo_de_Caso.pdf) e [Utilização do MPS-BR para análise do processo de desenvolvimento de software em startups](https://periodicos.pucminas.br/index.php/abakos/article/download/P.2316-9451.2016v5n1p18/10497/)
+Inspirado nos artigos [Implementação do MPS.BR na empresa Digifred Sistemas para Gestão Pública: Um Estudo de Caso ](https://www.ufsm.br/app/uploads/sites/333/2018/11/Implementa%C3%A7%C3%A3o_do_MPS.BR_na_empresa_Digifred_Sistemas_para_Gest%C3%A3o_P%C3%BAblica_Um_Estudo_de_Caso.pdf) e [Utilização do MPS-BR para análise do processo de desenvolvimento de software em startups](https://periodicos.pucminas.br/index.php/abakos/article/download/P.2316-9451.2016v5n1p18/10497/)
 ___________________________________________________________________________________________________________________________________________________________
 
 >Histórico da Revisão/ data: 16/12/2024/ versão: 0.2/ descrição: edição/ autor: Kaique de M. Penatti
