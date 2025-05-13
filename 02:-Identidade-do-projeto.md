@@ -1,4 +1,13 @@
 ___________________________________________________________________________________________________________________________________________________________
+>Histórico da Revisão/ data: 13/05/2025/ versão: 1.0/ descrição: edição do documento/ autor: Kaique de M. Penatti
+
+[Projeto Jira](https://penatti-kaique.atlassian.net/jira/software/projects/SCRUM/boards/1?atlOrigin=eyJpIjoiMDg4YjM1OWMzNDk2NGQxYTg1ZDAxMWQyMzE5MTMyZjYiLCJwIjoiaiJ9)
+
+Prévia:
+![jira1](https://drive.google.com/file/d/1Xrt0uENXiT14z4Vfq0U2IL6LwXOzjRYy/view?usp=drive_link)
+![jira2](https://drive.google.com/file/d/1plYUcG4qQxlpvUvZisefKHMg7vV0wU18/view?usp=drive_link)
+![jira3](https://drive.google.com/file/d/14mGvS9NrO_er-wd1KT5FcE7evQeNSFOx/view?usp=drive_link)
+___________________________________________________________________________________________________________________________________________________________
 >Histórico da Revisão/ data: 04/11/2024/ versão: 0.2/ descrição: criação do documento/ autor: Kaique de M. Penatti
 
 [Projeto - Trello](https://trello.com/invite/b/6716e176a497a612848eeb09/ATTI149389bb2db97c69ac142e24da3aac072BD93735/assessoria-producao-de-software)
