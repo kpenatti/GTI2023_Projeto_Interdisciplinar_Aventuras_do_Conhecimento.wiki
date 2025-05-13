@@ -4,9 +4,9 @@ ________________________________________________________________________________
 [Projeto Jira](https://penatti-kaique.atlassian.net/jira/software/projects/SCRUM/boards/1?atlOrigin=eyJpIjoiMDg4YjM1OWMzNDk2NGQxYTg1ZDAxMWQyMzE5MTMyZjYiLCJwIjoiaiJ9)
 
 Prévia:
-![jira1](https://drive.google.com/file/d/1Xrt0uENXiT14z4Vfq0U2IL6LwXOzjRYy/view?usp=drive_link)
-![jira2](https://drive.google.com/file/d/1plYUcG4qQxlpvUvZisefKHMg7vV0wU18/view?usp=drive_link)
-![jira3](https://drive.google.com/file/d/14mGvS9NrO_er-wd1KT5FcE7evQeNSFOx/view?usp=drive_link)
+![jira1](https://github.com/user-attachments/assets/c0cdff88-1cb0-41f2-8183-243ed0c087c1)
+![jira2](https://github.com/user-attachments/assets/9632c1da-acdd-407c-b3cd-ede9b5be7348)
+![jira3](https://github.com/user-attachments/assets/3749aabb-f1a6-494e-a5b5-da085b98a86b)
 ___________________________________________________________________________________________________________________________________________________________
 >Histórico da Revisão/ data: 04/11/2024/ versão: 0.2/ descrição: criação do documento/ autor: Kaique de M. Penatti
 
